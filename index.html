@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WSA - We Engine the Future | Formations Langues, Bureautique & Design</title>
+    <meta name="description" content="Centre de formation en langues étrangères, bureautique et design graphique. Développez vos compétences et construisez votre avenir avec WSA." />
+    <meta property="og:title" content="WSA - We Engine the Future | Centre de Formation" />
+    <meta property="og:description" content="Centre de formation pratique en langues étrangères, bureautique et design graphique. Préparez votre avenir professionnel." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function() {
+        try {
+          var currentFetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return currentFetch;
+            },
+            set: function(val) {
+              currentFetch = val;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // safe fallback
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/logo.png" />
+  </head>
+  <body class="bg-[#F5F7FA] text-[#171717] antialiased selection:bg-[#FFE600] selection:text-[#29245B]">
+    <div id="google_translate_element" style="display:none"></div>
+    <div id="root"></div>
+    <script>
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          { pageLanguage: 'fr', includedLanguages: 'fr,en,zh-CN,de,it,es', autoDisplay: false },
+          'google_translate_element'
+        );
+      }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
