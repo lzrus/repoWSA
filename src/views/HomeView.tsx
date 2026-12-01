@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion, useInView, useMotionValue, useTransform, animate, useScroll, useReducedMotion } from 'framer-motion';
+import { motion, useInView, useMotionValue, useTransform, animate, useScroll, useReducedMotion } from 'motion/react';
 import { useRef, useEffect } from 'react';
 import {
   Languages,
